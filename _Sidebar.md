@@ -1,5 +1,7 @@
 - 每日单词
     - [2018-05-18](https://github.com/wall-wxk/CET-6/wiki/2018-05-18)
     - [2018-05-21](https://github.com/wall-wxk/CET-6/wiki/2018-05-21)
+    - [2018-05-22](https://github.com/wall-wxk/CET-6/wiki/2018-05-22)
 - 归类单词
     - [month](https://github.com/wall-wxk/CET-6/wiki/month)
+    - [time](https://github.com/wall-wxk/CET-6/wiki/time)
